@@ -8,7 +8,9 @@ I am learning to analyse battery and supercapacitor data in Python. Each folder 
 | Folder | Topic |
 |---|---|
 | 01-python-basics | Capacity, capacity fade and retention |
+| 02-pandas-matplotlib | Loading and inspecting a cycler file with pandas |
 | data | The synthetic practice files |
+
 
 More folders will be added as I finish each topic.
 
