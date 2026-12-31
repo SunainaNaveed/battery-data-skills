@@ -11,3 +11,7 @@
 - The average current during the discharge of cycle 10 is -50.0 mA, as expected for C/2.
 
 **Run:** open `01_pandas_look.ipynb` in Jupyter and choose Run All.
+
+## Notebook 2: checking a messy file
+
+`02_data_checks_messy_file.ipynb` runs a short set of checks on `../data/cycling_raw_messy.csv` and finds 8 planted problems: empty voltage cells, text in a number column, an impossible voltage, time going backwards, a missing cycle, current in the wrong units, an inconsistent step label and duplicated rows. It only finds the problems and does not clean them.
